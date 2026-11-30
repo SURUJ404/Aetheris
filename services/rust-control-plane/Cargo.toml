@@ -31,7 +31,7 @@ wasmtime = { version = "50.0.3", default-features = false, features = [
     "anyhow",
     "parallel-compilation",
 ] }
-wasmtime-wasi = { version = "50.0.3", default-features = false, features = ["p1"] }
+wasmtime-wasi = { version = "51.0.0", default-features = false, features = ["p1"] }
 sha2 = "0.11.1"
 tokio-util = { version = "0.7.20", features = ["rt"] }
 chrono = { version = "0.4.45", features = ["serde"] }
