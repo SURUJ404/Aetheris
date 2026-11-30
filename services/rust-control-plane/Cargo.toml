@@ -23,7 +23,7 @@ sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio",
 # Core wasm + WASI preview1 only: no component model, no GC, no threads.
 # Trimming the default feature set keeps build time and the guest-visible
 # surface small; anything not enabled here cannot be linked by a guest.
-wasmtime = { version = "50.0.3", default-features = false, features = [
+wasmtime = { version = "51.0.0", default-features = false, features = [
     "std",
     "runtime",
     "cranelift",
